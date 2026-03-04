@@ -6,7 +6,7 @@
     "dev": "slidev",
     "build": "slidev build",
     "export": "slidev export --output slides.pdf",
-    "export:handbook": "pandoc handbook.md -o handbook.pdf --pdf-engine=xelatex -V CJKmainfont='Noto Sans SC' 2>/dev/null || echo 'PDF 导出需要安装 pandoc 和 xelatex'",
+    "export:handbook": "pandoc handbook.md -o handbook.pdf --pdf-engine=xelatex -V CJKmainfont='Noto Sans CJK SC' 2>/dev/null || echo 'PDF 导出需要安装 pandoc 和 xelatex'",
     "format": "prettier --write slides.md handbook.md"
   },
   "dependencies": {
