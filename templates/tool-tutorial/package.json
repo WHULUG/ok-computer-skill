@@ -1,0 +1,24 @@
+{
+  "name": "tool-tutorial-template",
+  "version": "1.0.0",
+  "description": "工具教程模板",
+  "scripts": {
+    "dev": "slidev",
+    "build": "slidev build",
+    "export": "slidev export --output slides.pdf",
+    "export:handbook": "pandoc handbook.md -o handbook.pdf --pdf-engine=xelatex -V CJKmainfont='Noto Sans SC' 2>/dev/null || echo 'PDF 导出需要安装 pandoc 和 xelatex'",
+    "format": "prettier --write slides.md handbook.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "^0.48.0",
+    "@slidev/theme-whulug": "^1.0.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "slidev": {
+    "theme": "whulug",
+    "colorSchema": "dark",
+    "canvasWidth": 980
+  }
+}
